@@ -1,0 +1,8 @@
+.active-link {
+	color: var(--active-link);
+	transition: 0.3s all;
+	text-decoration: none;
+	&:hover {
+		text-decoration: underline;
+	}
+}

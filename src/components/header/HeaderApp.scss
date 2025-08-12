@@ -1,0 +1,72 @@
+.header {
+    background: var(--blue-main-color);
+    padding: 0 10px;
+    margin: 0 -15px 0 -15px;
+    &__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    &__logout {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        svg {
+            width: 24px;
+            height: 24px;
+            path {
+                transition: .3s all;
+            }
+        }
+    }
+    &__nav {
+        &-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background: #fff;
+            border: 1px solid #fff;
+            gap: 1px;
+        }
+        &-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--blue-main-color);
+            padding: 20px 0;
+        }
+        &-link.router-link-active {
+            background: #fff;
+            font-weight: 700;
+        }
+    }
+}
+
+@media (hover: hover) {
+    .header {
+        &__logout {
+            &:hover {
+                svg {
+                    path {
+                        fill: var(--active-link);
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (hover: none) {
+    .header {
+        &__logout {
+            &:active {
+                svg {
+                    path {
+                        fill: var(--active-link);
+                    }
+                }
+            }
+        }
+    }
+}
